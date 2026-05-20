@@ -1,0 +1,32 @@
+### Power BI Step-by-Step Instructions (Task 3)
+To create a high-impact Marketing Funnel Dashboard in Power BI, follow these steps:
+
+Step 1: Data Import & Transformation
+
+1. Open Power BI Desktop and import marketing_funnel_data.csv .
+2. In Power Query :
+   - Add a Conditional Column to rank your stages:
+     - Awareness -> 1, Interest -> 2, Consideration -> 3, Intent -> 4, Purchase -> 5.
+   - Name this column StageOrder and change its type to Whole Number .
+3. Sort the ReachedStage column by StageOrder (in the Data view, select ReachedStage > Sort by Column > StageOrder ).
+Step 2: Funnel Visualization
+
+1. Select the Funnel visual from the pane.
+2. Drag ReachedStage to Category and LeadID (Count) to Values .
+3. Professional Tip : In the Format pane, turn on Conversion Rates . This will automatically show you the percentage of leads remaining from the first stage and the previous stage.
+Step 3: Channel Performance Dashboard
+
+1. Clustered Column Chart : Use Channel on the X-axis and a measure for Conversion Rate % on the Y-axis.
+2. Scatter Chart : Use AdSpend on the X-axis, Revenue on the Y-axis, and Channel as the Legend . This visually identifies your most profitable channels (top-left is best).
+3. Ribbon Chart : Use Date (Month) on the X-axis, Channel as the Legend, and LeadID (Count) as the Value to see how channel popularity shifts over time.
+Step 4: Financial Metrics (KPIs)
+
+1. Use Card visuals for:
+   - Total ROAS (Total Revenue / Total Ad Spend).
+   - Cost Per Acquisition (CPA) (Total Ad Spend / Count of Purchases).
+   - Total Leads .
+Step 5: Interactive Elements
+
+1. Add a Slicer for Channel and Date .
+2. Use Tooltips : Create a custom tooltip page that shows a small bar chart of "Drop-off Reasons" when hovering over a funnel stage.
+With this setup, you can interactively explore the conversion journey and pinpoint exactly where the marketing budget should be reallocated for maximum impact.
